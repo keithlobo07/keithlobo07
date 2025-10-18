@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+My name is Keith. I'm currently a second-year computing student at the University of Dundee!
+
+I'm currently learning to code in C and C++. I've worked with Python, MySQL, HTML, Js, and CSS before.
+
+You can connect with me on LinkedIn: www.linkedin.com/in/keith-lobo
 <!--
 **keithlobo07/keithlobo07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
